@@ -3,103 +3,386 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rahul Konar — M.Stat student at the Indian Statistical Institute, Kolkata. Research interests in statistics, probability, stochastic modelling, machine learning and quantitative finance." />
   <title>Rahul Konar | Portfolio</title>
+
   <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
   <link rel="icon" href="assets/profile.jpg">
 </head>
+
 <body class="bg-white text-gray-800 font-sans leading-relaxed">
 
   <!-- Navbar -->
-  <nav class="p-6 shadow-md bg-gray-50 flex justify-between items-center">
-    <h1 class="text-2xl font-semibold text-gray-800">Rahul Konar</h1>
-    <div class="space-x-6 text-gray-700">
-      <a href="#about" class="hover:text-blue-700">About</a>
-      <a href="#research" class="hover:text-blue-700">Research</a>
-      <a href="#education" class="hover:text-blue-700">Education</a>
-      <a href="#projects" class="hover:text-blue-700">Projects</a>
-      <a href="#contact" class="hover:text-blue-700">Contact</a>
+  <nav class="sticky top-0 z-50 px-6 py-4 shadow-md bg-gray-50">
+    <div class="max-w-5xl mx-auto flex flex-wrap justify-between items-center">
+      <a href="#about" class="text-2xl font-semibold text-gray-800">Rahul Konar</a>
+
+      <div class="mt-2 sm:mt-0 space-x-4 md:space-x-6 text-gray-700 text-sm md:text-base">
+        <a href="#about" class="hover:text-blue-700">About</a>
+        <a href="#research" class="hover:text-blue-700">Research</a>
+        <a href="#experience" class="hover:text-blue-700">Experience</a>
+        <a href="#education" class="hover:text-blue-700">Education</a>
+        <a href="#projects" class="hover:text-blue-700">Projects</a>
+        <a href="#achievements" class="hover:text-blue-700">Achievements</a>
+        <a href="#contact" class="hover:text-blue-700">Contact</a>
+      </div>
     </div>
   </nav>
 
   <!-- Hero / About -->
-  <section id="about" class="max-w-4xl mx-auto text-center py-16 px-4">
-    <!img src="assets/profile.jpg" alt="Profile" class="w-32 h-32 mx-auto rounded-full shadow-lg mb-6">
-    <h2 class="text-3xl font-bold mb-2">Hello, I'm Rahul 👋</h2>
-    <p class="text-lg text-gray-600">
-      Undergraduate at the Indian Statistical Institute, Kolkata.<br>
-      Interested in Probability, Statistics, and Machine Learning.<br>
-      Aspiring researcher exploring the intersection of statistics and finance.
+  <section id="about" class="max-w-5xl mx-auto text-center py-20 px-4">
+
+    <!-- Optional profile image
+    <img src="assets/profile.jpg"
+         alt="Rahul Konar"
+         class="w-32 h-32 mx-auto rounded-full shadow-lg mb-6 object-cover">
+    -->
+
+    <p class="text-blue-700 font-medium mb-3">M.Stat Student · Indian Statistical Institute, Kolkata</p>
+
+    <h1 class="text-4xl md:text-5xl font-bold mb-5 text-gray-900">
+      Hello, I'm Rahul 👋
+    </h1>
+
+    <p class="max-w-3xl mx-auto text-lg text-gray-600">
+      I am a Master of Statistics student at the Indian Statistical Institute, Kolkata,
+      with a B.Stat (Honours with Distinction). My interests lie in statistical inference,
+      probability, stochastic modelling, machine learning and quantitative finance.
+      My research has included accelerated life testing under censoring, ecological network
+      modelling and computational methods for statistical estimation.
     </p>
-    <div class="mt-6 space-x-4">
-      <a href="Latex_Resume_Template (11).pdf" class="text-blue-700 font-medium hover:underline">View CV</a>
-      <a href="mailto:rahulkonar38@gmail.com" class="text-blue-700 font-medium hover:underline">Email</a>
-      <a href="www.linkedin.com/in/rahul-konar-ug-isik" class="text-blue-700 font-medium hover:underline">LinkedIn</a>
-      <a href="https://github.com/RTheKonar" class="text-blue-700 font-medium hover:underline">GitHub</a>
+
+    <div class="mt-8 flex flex-wrap justify-center gap-4">
+      <!-- Rename/upload your latest CV in the repository as Rahul_Konar_CV.pdf -->
+      <a href="Latex_Resume_Template (11).pdf"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="px-5 py-2 rounded-lg bg-gray-900 text-white font-medium hover:bg-gray-700">
+        View CV
+      </a>
+
+      <a href="mailto:bs2338@isical.ac.in"
+         class="px-5 py-2 rounded-lg border border-gray-300 text-gray-800 font-medium hover:border-blue-700 hover:text-blue-700">
+        Email
+      </a>
+
+      <a href="https://www.linkedin.com/in/rahul-konar-ug-isik"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="px-5 py-2 rounded-lg border border-gray-300 text-gray-800 font-medium hover:border-blue-700 hover:text-blue-700">
+        LinkedIn
+      </a>
+
+      <a href="https://github.com/RTheKonar"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="px-5 py-2 rounded-lg border border-gray-300 text-gray-800 font-medium hover:border-blue-700 hover:text-blue-700">
+        GitHub
+      </a>
     </div>
   </section>
 
   <!-- Research -->
-  <section id="research" class="max-w-4xl mx-auto py-12 px-4">
-    <h2 class="text-2xl font-semibold mb-6 text-gray-800">Research</h2>
-    <div class="space-y-4">
-      <div>
-        <h3 class="font-bold text-lg">Statistical Inference for Weibull Accelerated Lifetimes</h3>
-        <p class="text-gray-600">Worked on Accelerated Life Testing with Prof. Raghu Nandan Sengupta, IIT Kanpur and Prof. Neeraj Joshi, IIT Delhi — exploring hybrid censoring schemes and parameter estimation under stress variables.</p>
-      </div>
-      <div>
-        <h3 class="font-bold text-lg">Fundamentals of Quantitative Finance</h3>
-        <p class="text-gray-600">Summer project at IIT Ropar under Prof. Puneet Pasricha — studied asset pricing models and options under the Binomial Asset Pricing framework.</p>
+  <section id="research" class="bg-gray-50">
+    <div class="max-w-5xl mx-auto py-14 px-4">
+      <h2 class="text-3xl font-semibold mb-8 text-gray-900">Research</h2>
+
+      <div class="grid md:grid-cols-2 gap-6">
+
+        <article class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+          <p class="text-sm text-blue-700 font-medium mb-2">Publication · 2026</p>
+          <h3 class="font-bold text-xl mb-3">
+            Likelihood-Based Regression for Weibull Accelerated Life Testing Model Under Censored Data
+          </h3>
+          <p class="text-gray-600 mb-4">
+            Joint work with R. Jat, N. Joshi and R. N. Sengupta. The work develops likelihood-based
+            regression methodology for Weibull accelerated life testing under censored data.
+            Currently under review.
+          </p>
+          <a href="https://arxiv.org/abs/2601.06890"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="text-blue-700 font-medium hover:underline">
+            arXiv:2601.06890
+          </a>
+        </article>
+
+        <article class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+          <p class="text-sm text-blue-700 font-medium mb-2">ISI Kolkata · Summer 2026</p>
+          <h3 class="font-bold text-xl mb-3">Ecological Network Modelling</h3>
+          <p class="text-gray-600">
+            Studied stochastic metapopulation models and derived a stochastic propagation
+            equation for k-patch systems. Used extensive simulations to investigate and validate
+            the theoretical results.
+          </p>
+        </article>
+
+        <article class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+          <p class="text-sm text-blue-700 font-medium mb-2">IIT Kanpur · 2025–2026</p>
+          <h3 class="font-bold text-xl mb-3">Accelerated Life Testing Under Censoring</h3>
+          <p class="text-gray-600">
+            Worked on accelerated life testing models under censoring, including Weibull accelerated
+            lifetimes under Progressive Hybrid and Adaptive Progressive Hybrid censoring, and later
+            log-logistic lifetime models with middle censoring.
+          </p>
+        </article>
+
+        <article class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+          <p class="text-sm text-blue-700 font-medium mb-2">IIT Ropar · Summer 2024</p>
+          <h3 class="font-bold text-xl mb-3">Fundamentals of Quantitative Finance</h3>
+          <p class="text-gray-600">
+            Studied bonds, equities, derivatives, risk-neutral pricing, the binomial asset-pricing
+            model and Black–Scholes option pricing under the supervision of Prof. Puneet Pasricha.
+          </p>
+        </article>
+
       </div>
     </div>
   </section>
 
+  <!-- Experience -->
+  <section id="experience" class="max-w-5xl mx-auto py-14 px-4">
+    <h2 class="text-3xl font-semibold mb-8 text-gray-900">Experience</h2>
+
+    <div class="space-y-6">
+
+      <div class="border-l-4 border-blue-700 pl-5">
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline">
+          <h3 class="font-bold text-xl">Research Consultant · WorldQuant</h3>
+          <span class="text-gray-500 text-sm">May 2026 – Jul 2026</span>
+        </div>
+        <p class="text-gray-600 mt-2">
+          Generated and backtested quantitative trading alphas over markets worldwide.
+        </p>
+      </div>
+
+      <div class="border-l-4 border-gray-300 pl-5">
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline">
+          <h3 class="font-bold text-xl">Summer Intern · ISI Kolkata</h3>
+          <span class="text-gray-500 text-sm">May 2026 – Jul 2026</span>
+        </div>
+        <p class="text-gray-600 mt-2">
+          Worked on stochastic ecological network and metapopulation modelling.
+        </p>
+      </div>
+
+      <div class="border-l-4 border-gray-300 pl-5">
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline">
+          <h3 class="font-bold text-xl">Summer Intern · IIT Kanpur</h3>
+          <span class="text-gray-500 text-sm">May 2026 – Jul 2026</span>
+        </div>
+        <p class="text-gray-600 mt-2">
+          Studied accelerated life testing with log-logistic lifetime distributions under middle censoring.
+        </p>
+      </div>
+
+      <div class="border-l-4 border-gray-300 pl-5">
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline">
+          <h3 class="font-bold text-xl">SURGE Intern · IIT Kanpur</h3>
+          <span class="text-gray-500 text-sm">May 2025 – Jul 2025</span>
+        </div>
+        <p class="text-gray-600 mt-2">
+          Developed statistical methodology for Weibull accelerated life testing under hybrid
+          censoring schemes. The work led to a preprint subsequently submitted for peer review.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
   <!-- Education -->
-  <section id="education" class="max-w-4xl mx-auto py-12 px-4 bg-gray-50 rounded-xl">
-    <h2 class="text-2xl font-semibold mb-6 text-gray-800">Education</h2>
-    <ul class="space-y-4">
-      <li>
-        <strong>Bachelor’s in Statistics</strong>, Indian Statistical Institute, Kolkata (2023–2026)  
-        <br><span class="text-gray-600">Coursework:Linear Algebra, Real Analysis, Probability, Statistical Methods, Parametric Inference, Linear Models, Design and Analysis of Algorithms</span>
-      </li>
-      <li>
-        <strong>Winter School in Deep Learning</strong>, ISI Kolkata  
-        <br><span class="text-gray-600">A winter course on deep learning covering  Autoencoders, CNNs, GANs, GNNs, Diffusion models, RNNs, Attention
-mechanics, Transformers, Causal Inference, Reinforcement Learning, etc. </span>
-      </li>
-    </ul>
+  <section id="education" class="bg-gray-50">
+    <div class="max-w-5xl mx-auto py-14 px-4">
+      <h2 class="text-3xl font-semibold mb-8 text-gray-900">Education</h2>
+
+      <div class="space-y-7">
+
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+          <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline">
+            <h3 class="font-bold text-xl">Master of Statistics (M.Stat)</h3>
+            <span class="text-gray-500 text-sm">2026 – Present</span>
+          </div>
+          <p class="text-gray-700 mt-1">Indian Statistical Institute, Kolkata</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+          <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline">
+            <h3 class="font-bold text-xl">Bachelor of Statistics (Honours)</h3>
+            <span class="text-gray-500 text-sm">2023 – 2026</span>
+          </div>
+          <p class="text-gray-700 mt-1">Indian Statistical Institute, Kolkata</p>
+          <p class="text-blue-700 font-medium mt-2">Honours with Distinction</p>
+        </div>
+
+        <div>
+          <h3 class="font-semibold text-lg mb-2">Selected Coursework</h3>
+          <p class="text-gray-600">
+            Probability Theory, Stochastic Processes, Statistical Methods, Parametric Inference,
+            Linear Statistical Models, Non-Parametric Inference and Sequential Methods,
+            Statistical Quality Control and Operations Research, Deep Learning, Real Analysis,
+            Linear Algebra, Sample Surveys, Design and Analysis of Algorithms, Microeconomics,
+            Macroeconomics, and Economic, Demographic and Official Statistics.
+          </p>
+        </div>
+
+      </div>
+    </div>
   </section>
 
   <!-- Projects -->
-  <section id="projects" class="max-w-4xl mx-auto py-12 px-4">
-    <h2 class="text-2xl font-semibold mb-6 text-gray-800">Projects</h2>
-    <ul class="space-y-4">
-      <li>
-        <strong>Pairs Trading Strategy</strong> — Built a statistical arbitrage model using Python and R to exploit mean reversion between equity pairs.
-      </li>
-	<li>
-      <strong>An Analysis of Unbalanced Economic Growth in India and its Causes</strong> — with Prof. Ayanendranath Basu, ISI Kolkata. 
-      Analysed Indicus datasets to study regional divergence in growth across Indian states, finding strong inter-state divergence and limited intra-state convergence.
-    </li>
+  <section id="projects" class="max-w-5xl mx-auto py-14 px-4">
+    <h2 class="text-3xl font-semibold mb-8 text-gray-900">Selected Projects</h2>
 
-    <li>
-      <strong>Exploring Cross-Correlation Using Shuffles of M</strong> — with Prof. Arnab Chakraborty, ISI Kolkata. 
-      Investigated Chat­terjee’s correlation coefficient through shuffled samples to examine its claim of detecting all forms of dependence.
-    </li>
+    <div class="grid md:grid-cols-2 gap-6">
 
-          </ul>
+      <article class="p-6 rounded-xl border border-gray-200">
+        <h3 class="font-bold text-lg mb-2">ResearchPilot</h3>
+        <p class="text-gray-600">
+          Built and deployed an agentic AI application for streamlining literature-review workflows
+          on Google Cloud Run. Implemented Model Context Protocol and security features based on
+          the Seven Pillars of Agentic AI.
+        </p>
+        <a href="https://github.com/RTheKonar"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="inline-block mt-3 text-blue-700 font-medium hover:underline">
+          GitHub
+        </a>
+      </article>
+
+      <article class="p-6 rounded-xl border border-gray-200">
+        <h3 class="font-bold text-lg mb-2">Causality in PM2.5 and Temperature Data</h3>
+        <p class="text-gray-600">
+          Analysed meteorological and pollution data from West Bengal using VAR models and
+          Granger-causality tests, followed by a point-source diffusion model for spatio-temporal
+          pollution variation.
+        </p>
+      </article>
+
+      <article class="p-6 rounded-xl border border-gray-200">
+        <h3 class="font-bold text-lg mb-2">Regional Differentials in NFHS-5 Data</h3>
+        <p class="text-gray-600">
+          Studied fertility, early marriage, child mortality and women's unemployment in Punjab
+          and Jammu & Kashmir using regression-based analysis of NFHS-5 data.
+        </p>
+      </article>
+
+      <article class="p-6 rounded-xl border border-gray-200">
+        <h3 class="font-bold text-lg mb-2">NSS 75th Round Education Analysis</h3>
+        <p class="text-gray-600">
+          Analysed educational discontinuity and non-enrolment for Kerala and India across sectors,
+          gender groups and expenditure quintiles.
+        </p>
+      </article>
+
+      <article class="p-6 rounded-xl border border-gray-200">
+        <h3 class="font-bold text-lg mb-2">Industrial Production Growth in India</h3>
+        <p class="text-gray-600">
+          Analysed India's monthly Index of Industrial Production from 1994–2024 using time-series
+          methods, including trend/seasonality decomposition and stationarity testing.
+        </p>
+      </article>
+
+      <article class="p-6 rounded-xl border border-gray-200">
+        <h3 class="font-bold text-lg mb-2">Exploring Cross-Correlation Using Shuffles of M</h3>
+        <p class="text-gray-600">
+          Investigated Chatterjee's correlation coefficient, stochastic independence, Sklar's theorem
+          and shuffle constructions related to the Fréchet–Hoeffding bound.
+        </p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements" class="bg-gray-50">
+    <div class="max-w-5xl mx-auto py-14 px-4">
+      <h2 class="text-3xl font-semibold mb-8 text-gray-900">Selected Achievements</h2>
+
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div class="bg-white rounded-xl p-5 border border-gray-100">
+          <span class="font-bold">GATE Statistics 2026</span>
+          <p class="text-gray-600">All India Rank 8</p>
+        </div>
+
+        <div class="bg-white rounded-xl p-5 border border-gray-100">
+          <span class="font-bold">TIFR GS 2026</span>
+          <p class="text-gray-600">Cleared written and interview stages; offered admission to TIFR CAM</p>
+        </div>
+
+        <div class="bg-white rounded-xl p-5 border border-gray-100">
+          <span class="font-bold">ISI Entrance 2023</span>
+          <p class="text-gray-600">All India Rank 5</p>
+        </div>
+
+        <div class="bg-white rounded-xl p-5 border border-gray-100">
+          <span class="font-bold">Simon Marais Mathematics Competition</span>
+          <p class="text-gray-600">Top Quartile in the Pairs category, 2024 and 2025</p>
+        </div>
+
+        <div class="bg-white rounded-xl p-5 border border-gray-100">
+          <span class="font-bold">IIT JAM 2026</span>
+          <p class="text-gray-600">Mathematical Statistics · All India Rank 42</p>
+        </div>
+
+        <div class="bg-white rounded-xl p-5 border border-gray-100">
+          <span class="font-bold">CAT 2025</span>
+          <p class="text-gray-600">99.27 percentile</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="max-w-5xl mx-auto py-14 px-4">
+    <h2 class="text-3xl font-semibold mb-6 text-gray-900">Skills</h2>
+
+    <div class="space-y-3 text-gray-600">
+      <p><strong class="text-gray-800">Programming:</strong> Python, R, Git, Linux</p>
+      <p><strong class="text-gray-800">Tools:</strong> Pandas, NumPy, Matplotlib, OpenCV, Keras, PyTorch, TensorFlow, LaTeX, Microsoft Office</p>
+      <p><strong class="text-gray-800">Languages:</strong> English, Hindi, Bengali</p>
+    </div>
   </section>
 
   <!-- Contact -->
-  <section id="contact" class="text-center py-12">
-    <h2 class="text-2xl font-semibold mb-4 text-gray-800">Contact</h2>
-    <p>Email: <a href="mailto:rahulkonar38@gmail.com" class="text-blue-700 hover:underline">rahulkonar38@gmail.com</a></p>
+  <section id="contact" class="bg-gray-900 text-white">
+    <div class="max-w-5xl mx-auto text-center py-14 px-4">
+      <h2 class="text-3xl font-semibold mb-4">Contact</h2>
+      <p class="text-gray-300 mb-5">
+        Feel free to reach out regarding research, quantitative finance, statistics or collaboration.
+      </p>
+
+      <div class="flex flex-wrap justify-center gap-5">
+        <a href="mailto:bs2338@isical.ac.in" class="text-blue-300 hover:underline">
+          bs2338@isical.ac.in
+        </a>
+
+        <a href="mailto:rahulkonar38@gmail.com" class="text-blue-300 hover:underline">
+          Personal Email
+        </a>
+
+        <a href="https://www.linkedin.com/in/rahul-konar-ug-isik"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="text-blue-300 hover:underline">
+          LinkedIn
+        </a>
+
+        <a href="https://github.com/RTheKonar"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="text-blue-300 hover:underline">
+          GitHub
+        </a>
+      </div>
+    </div>
   </section>
 
   <footer class="text-center text-gray-500 text-sm py-6 border-t">
-    © 2025 Rahul Konar
+    © 2026 Rahul Konar
   </footer>
+
 </body>
 </html>
 
-
-
+   
